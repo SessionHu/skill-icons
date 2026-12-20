@@ -6,6 +6,7 @@
 # Docs
 
 - [Docs](#docs)
+- [Cloudflare Workers](#cloudflare-workers)
 - [Example](#example)
 - [Specifying Icons](#specifying-icons)
 - [Themed Icons](#themed-icons)
@@ -14,6 +15,23 @@
 - [Centering Icons](#centering-icons)
 - [Icons List](#icons-list)
 - [💖 Support the Project](#-support-the-project)
+
+# Cloudflare Workers
+
+The project can also run as a Cloudflare Worker. With Node.js 22.19 or newer, install the npm dependencies and start the local development server:
+
+```sh
+npm install
+npm run dev
+```
+
+The Worker serves the same `/api/icons` endpoint as the existing deployment. To publish it to your Cloudflare account, authenticate Wrangler and run:
+
+```sh
+npm run deploy
+```
+
+Wrangler runs the SVG build script before starting or deploying. To generate the JSON file on its own, use `npm run build:icons`; the generated `worker/icons.json` contains all SVG assets and is ignored by Git.
 
 # Example
 

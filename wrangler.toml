@@ -1,0 +1,8 @@
+name = "skill-icons-worker"
+main = "worker/index.js"
+compatibility_date = "2024-09-23"
+workers_dev = true
+
+[build]
+command = "npm run build:icons"
+watch_dir = ["assets", "scripts", "worker"]
